@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile | StudySync</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-logo">
+        <div class="logo-mark">SS</div>
+        <div class="logo-text">
+          <span class="logo-title">StudySync</span>
+          <span class="logo-subtitle">Time manager</span>
+        </div>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html" class="nav-item">
+          <span class="nav-label">Dashboard</span>
+        </a>
+        <a href="tasks.html" class="nav-item">
+          <span class="nav-label">Tasks</span>
+        </a>
+        <a href="schedule.html" class="nav-item">
+          <span class="nav-label">Schedule</span>
+        </a>
+        <a href="ai_advisor.html" class="nav-item">
+          <span class="nav-label">AI Advisor</span>
+        </a>
+        <a href="profile.html" class="nav-item active">
+          <span class="nav-label">Profile</span>
+        </a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <header class="page-header">
+        <div class="page-title-group">
+          <h1>Profile</h1>
+          <p class="page-subtitle">A quick snapshot of your academic profile.</p>
+        </div>
+        <div class="page-meta">
+          <span class="page-date">Student Card</span>
+          <div class="profile-pill">
+            <div class="profile-avatar">S</div>
+            <span>Student</span>
+          </div>
+        </div>
+      </header>
+
+      <div class="page-content">
+        <section class="profile-page split-layout">
+          <div class="profile-left">
+            <div class="profile-photo" role="img" aria-label="Profile photo"></div>
+            <div class="profile-about">
+              <h2>About Me</h2>
+              <p>
+                Hey, I am Sudiksha. I created this website as a project for the course Web Programming.
+                I am new to this field but I have always wanted to build something of my own. Starting
+                with frontend, I am really glad I could start somewhere. This website aims at creating
+                a proper schedule for students so that they don’t miss any deadlines and at the same
+                time don’t have to worry about having too much fun. Personally, I have always had a
+                fear of missing deadlines and running short of time but with StudySync, one can get a
+                proper schedule of when to complete what tasks so that every important work is completed
+                in time.
+              </p>
+            </div>
+          </div>
+
+          <div class="profile-right">
+            <div class="profile-resume">
+              <div class="resume-header">
+                <h2>Resume</h2>
+                <a class="resume-link" href="resume.pdf" target="_blank" rel="noopener">Open resume</a>
+              </div>
+              <iframe class="resume-frame" src="resume.pdf" title="Resume"></iframe>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

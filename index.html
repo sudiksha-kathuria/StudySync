@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudySync | Smart Study Planner</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="login-page">
+    <div class="login-card">
+      <div class="login-brand">
+        <div class="logo-mark">SS</div>
+        <div>
+          <h1>StudySync</h1>
+          <p class="subtitle">Plan smarter study days, without missing deadlines.</p>
+        </div>
+      </div>
+
+      <form id="profileForm" class="login-form">
+        <div class="login-row">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="you@college.edu" required />
+        </div>
+
+        <div class="login-row">
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="Create a password" required />
+        </div>
+
+        <div class="login-split">
+          <div class="login-row">
+            <label for="name">Full name</label>
+            <input type="text" id="name" placeholder="Sudiksha" required />
+          </div>
+          <div class="login-row">
+            <label for="year">Year / Grade</label>
+            <input type="text" id="year" placeholder="2nd year" required />
+          </div>
+        </div>
+
+        <div class="login-row">
+          <label for="hours">Study hours available today</label>
+          <input type="number" id="hours" min="1" max="16" placeholder="6" required />
+        </div>
+
+        <button type="submit">Continue to Dashboard</button>
+        <p class="login-note">By continuing, you agree to keep your study plan updated.</p>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

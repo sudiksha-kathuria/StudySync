@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Advisor | StudySync</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-logo">
+        <div class="logo-mark">SS</div>
+        <div class="logo-text">
+          <span class="logo-title">StudySync</span>
+          <span class="logo-subtitle">Time manager</span>
+        </div>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html" class="nav-item">
+          <span class="nav-label">Dashboard</span>
+        </a>
+        <a href="tasks.html" class="nav-item">
+          <span class="nav-label">Tasks</span>
+        </a>
+        <a href="schedule.html" class="nav-item">
+          <span class="nav-label">Schedule</span>
+        </a>
+        <a href="ai_advisor.html" class="nav-item active">
+          <span class="nav-label">AI Advisor</span>
+        </a>
+        <a href="profile.html" class="nav-item">
+          <span class="nav-label">Profile</span>
+        </a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <header class="page-header">
+        <div class="page-title-group">
+          <h1>AI Advisor</h1>
+          <p class="page-subtitle">Personalized guidance for tasks and schedule focus.</p>
+        </div>
+        <div class="page-meta">
+          <span class="page-date">Focus Coach</span>
+          <div class="profile-pill">
+            <div class="profile-avatar">S</div>
+            <span>Student</span>
+          </div>
+        </div>
+      </header>
+
+      <div class="page-content">
+        <section class="advisor-card">
+          <div class="advisor-header">
+            <h2>Today’s Study Snapshot</h2>
+            <p class="subtitle">Your AI coach summarizes priorities and a clean plan.</p>
+          </div>
+
+          <div class="advisor-grid">
+            <div class="advisor-panel">
+              <h3>Tasks Overview</h3>
+              <p class="advisor-note">Pulls from your task list and orders by deadline + priority.</p>
+              <div class="advisor-placeholder" id="advisorTasks">Add tasks to get a ranked list here.</div>
+            </div>
+
+            <div class="advisor-panel">
+              <h3>Calendar Guidance</h3>
+              <p class="advisor-note">Uses your weekly calendar to suggest a smart flow.</p>
+              <div class="advisor-placeholder" id="advisorCalendar">Your schedule insights will appear here.</div>
+            </div>
+          </div>
+
+          <div class="advisor-actions">
+            <button onclick="getAISuggestions()">Generate advice</button>
+          </div>
+
+          <div class="advisor-output" id="aiOutput">AI advice will appear here...</div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Schedule | StudySync</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-logo">
+        <div class="logo-mark">SS</div>
+        <div class="logo-text">
+          <span class="logo-title">StudySync</span>
+          <span class="logo-subtitle">Time manager</span>
+        </div>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html" class="nav-item">
+          <span class="nav-label">Dashboard</span>
+        </a>
+        <a href="tasks.html" class="nav-item">
+          <span class="nav-label">Tasks</span>
+        </a>
+        <a href="schedule.html" class="nav-item active">
+          <span class="nav-label">Schedule</span>
+        </a>
+        <a href="dashboard.html#ai-section" class="nav-item">
+          <span class="nav-label">AI Advisor</span>
+        </a>
+        <a href="profile.html" class="nav-item">
+          <span class="nav-label">Profile</span>
+        </a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <header class="page-header">
+        <div class="page-title-group">
+          <h1>Schedule</h1>
+          <p class="page-subtitle">Weekly view synced from your tasks.</p>
+        </div>
+        <div class="page-meta">
+          <span class="page-date">Weekly Plan</span>
+          <div class="profile-pill">
+            <div class="profile-avatar">S</div>
+            <span>Student</span>
+          </div>
+        </div>
+      </header>
+
+      <div class="page-content">
+        <section class="calendar-card">
+          <div class="calendar-toolbar">
+            <div class="calendar-nav">
+              <button class="btn-icon" id="prevWeek" aria-label="Previous week">◀</button>
+              <button class="btn-secondary" id="todayBtn">Today</button>
+              <button class="btn-icon" id="nextWeek" aria-label="Next week">▶</button>
+              <div class="calendar-range" id="weekRange"></div>
+            </div>
+            <div class="calendar-actions">
+              <label class="calendar-picker-label">
+                Week of
+                <input type="date" id="weekPicker">
+              </label>
+              <button class="btn-secondary" id="syncTasksBtn">Sync tasks</button>
+            </div>
+          </div>
+
+          <p class="calendar-hint">Tasks are placed on their deadline dates and stacked from 8:00 AM.</p>
+
+          <div class="calendar-head" id="calendarHead"></div>
+          <div class="calendar-body">
+            <div class="calendar-times" id="calendarTimes"></div>
+            <div class="calendar-days" id="calendarDays"></div>
+            <div class="calendar-empty" id="calendarEmpty">No tasks scheduled this week yet.</div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
